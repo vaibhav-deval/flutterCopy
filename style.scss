@@ -1,0 +1,320 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-size: clamp(12px, 1vw, 18px);
+}
+
+@mixin flexCenter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+@mixin flexAlignCenter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+
+  header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    box-shadow: 0px 0px 3px rgb(255, 0, 174);
+    .eventBar {
+      width: 100%;
+      padding: 1rem 0;
+      background: linear-gradient(
+        to right,
+        rgb(29, 126, 237),
+        rgb(129, 41, 223)
+      );
+      a {
+        text-decoration: none;
+        color: white;
+      }
+      @include flexCenter;
+    }
+
+    .navBar {
+      height: fit-content;
+      width: 100%;
+      padding: 1rem 1rem;
+      background: #fff;
+      @include flexAlignCenter();
+    }
+    .menu i {
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+  }
+
+  .hero {
+    padding-top: 12rem;
+    width: 100%;
+    @include flexCenter();
+    flex-direction: column;
+    .media > img {
+      object-fit: cover;
+      width: 100%;
+    }
+
+    .media > h1 {
+      text-align: center;
+      font-size: 3rem;
+      margin-top: 1rem;
+      line-height: 3.5rem;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+        sans-serif;
+    }
+    h2 {
+      font-weight: 900;
+      font-size: 2rem;
+      margin-top: 9rem;
+      text-align: center;
+      padding: 0 2.5rem;
+      font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+        "Lucida Sans Unicode", Geneva, Verdana, sans-serif, "Arial Narrow",
+        Arial, sans-serif;
+    }
+  }
+
+  section.content-container {
+    width: 100%;
+    section.feature-cards {
+      .feature-card {
+        width: 100%;
+        height: fit-content;
+        margin-top: 5rem;
+        padding: 1rem;
+        display: flex;
+        flex-direction: column;
+
+        img {
+          width: 100%;
+          object-fit: cover;
+        }
+        h3 {
+          font-size: 1.8rem;
+        }
+        p {
+          margin-top: 1rem;
+          font-size: 1.5rem;
+          line-height: 1.5rem;
+          color: rgb(115, 115, 115);
+        }
+      }
+    }
+    section.cta {
+    margin-top: 15rem;
+    @include flexCenter();
+    justify-content: center;
+    .wrapper {
+      display: flex;
+      position: relative;
+      margin-top: 6rem;
+      padding: 5rem 2rem;
+      gap: 20rem;
+      justify-content: center;
+      flex-direction: column;
+      width: 90%;
+
+      color: #fff;
+      hgroup {
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        padding: 2rem;
+        flex-direction: column;
+        h3 {
+          font-size: 4rem;
+        }
+        p {
+          margin-top: 1rem;
+          font-size: 2rem;
+        }
+        .buttons {
+          .btn {
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 2rem;
+            margin-right: 1rem;
+            padding: 0.7rem 2rem;
+            background: white;
+            color: rgb(10, 110, 178);
+            border: 1px solid rgb(0, 0, 0);
+            text-decoration: none;
+            border-radius: 2rem;
+            font-size: 1.5rem;
+          }
+          .more {
+            font-size: 1.5rem;
+            text-decoration: none;
+            color: white;
+            font-weight: 900;
+          }
+        }
+      }
+      .media {
+        border-radius: 5rem;
+        background-color: #042449;
+        position: absolute;
+        z-index: -1;
+        img {
+          border-radius: 5rem;
+          width: 100%;
+          object-fit: cover;
+        }
+      }
+    }
+  }
+  }
+
+  .features {
+    padding: 0 1rem;
+    @include flexCenter();
+    flex-direction: column-reverse;
+    .media {
+      img {
+        width: 100%;
+        object-fit: cover;
+      }
+    }
+    .text {
+      hgroup {
+        h4 {
+          font-size: 1.2rem;
+          font-weight: 800;
+          color: rgb(71, 71, 71);
+        }
+        h3 {
+          font-size: 3rem;
+          margin-top: 1rem;
+        }
+      }
+      p {
+        font-size: 1.5rem;
+        margin-top: 2rem;
+      }
+      a {
+        cursor: pointer;
+      }
+      a.btn {
+        display: inline-block;
+        margin-top: 2rem;
+        margin-right: 1rem;
+        padding: 0.7rem 2rem;
+        background: transparent;
+        color: rgb(10, 110, 178);
+        border: 1px solid rgb(13, 105, 166);
+        text-decoration: none;
+        border-radius: 2rem;
+      }
+      a.more {
+        text-decoration: none;
+        color: black;
+        font-weight: 900;
+      }
+    }
+  }
+
+  
+}
+
+@media (min-width: 1028px) {
+  
+  section.hero {
+    padding-right: 9rem;
+    padding-left: 9rem;
+    .media {
+      
+      padding-right: 14rem;
+      padding-left: 14rem;
+      @include flexAlignCenter();
+      flex-direction: row-reverse;
+      justify-content: center;
+
+      img {
+        width: 40%;
+      }
+      h1 {
+        font-size: 5.5rem;
+        display: inline-block;
+        line-height: normal;
+        text-align: left;
+      }
+    }
+    h2{
+      padding: 0 25rem;
+    }
+  }
+  section.content-container {
+    padding-right: 9rem;
+    padding-left: 9rem;
+    section.feature-cards {
+      display: flex;
+      
+      flex-direction: row;
+      .feature-card {
+        width: 25%;
+        
+        img{
+          margin-top: 5rem;
+        }
+        
+      }
+    }
+    
+      .features{
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        
+        .text{
+          padding: 0 20rem ;
+          h3{
+            font-size: 4rem;
+          }
+        }
+        
+        .media{
+          width: 100%;
+        }
+      }
+
+      .reverse{
+        flex-direction: row-reverse;
+      }
+      
+      section.cta{
+        .wrapper{
+          
+          
+          .media{
+              height: 90%;
+              width: 90%;
+            img{
+              height: 100%;
+              
+            }
+          }
+        }
+        
+      }
+      
+    }
+   
+  }
+
+

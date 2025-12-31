@@ -1,0 +1,277 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-size: clamp(12px, 1vw, 18px);
+}
+
+main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+main header {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  box-shadow: 0px 0px 3px rgb(255, 0, 174);
+}
+main header .eventBar {
+  width: 100%;
+  padding: 1rem 0;
+  background: linear-gradient(to right, rgb(29, 126, 237), rgb(129, 41, 223));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main header .eventBar a {
+  text-decoration: none;
+  color: white;
+}
+main header .navBar {
+  height: -moz-fit-content;
+  height: fit-content;
+  width: 100%;
+  padding: 1rem 1rem;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+main header .menu i {
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+main .hero {
+  padding-top: 12rem;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+main .hero .media > img {
+  -o-object-fit: cover;
+     object-fit: cover;
+  width: 100%;
+}
+main .hero .media > h1 {
+  text-align: center;
+  font-size: 3rem;
+  margin-top: 1rem;
+  line-height: 3.5rem;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+main .hero h2 {
+  font-weight: 900;
+  font-size: 2rem;
+  margin-top: 9rem;
+  text-align: center;
+  padding: 0 2.5rem;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande", "Lucida Sans Unicode", Geneva, Verdana, sans-serif, "Arial Narrow", Arial, sans-serif;
+}
+main section.content-container {
+  width: 100%;
+}
+main section.content-container section.feature-cards .feature-card {
+  width: 100%;
+  height: -moz-fit-content;
+  height: fit-content;
+  margin-top: 5rem;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+main section.content-container section.feature-cards .feature-card img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main section.content-container section.feature-cards .feature-card h3 {
+  font-size: 1.8rem;
+}
+main section.content-container section.feature-cards .feature-card p {
+  margin-top: 1rem;
+  font-size: 1.5rem;
+  line-height: 1.5rem;
+  color: rgb(115, 115, 115);
+}
+main section.content-container section.cta {
+  margin-top: 15rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-content: center;
+}
+main section.content-container section.cta .wrapper {
+  display: flex;
+  position: relative;
+  margin-top: 6rem;
+  padding: 5rem 2rem;
+  gap: 20rem;
+  justify-content: center;
+  flex-direction: column;
+  width: 90%;
+  color: #fff;
+}
+main section.content-container section.cta .wrapper hgroup {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  padding: 2rem;
+  flex-direction: column;
+}
+main section.content-container section.cta .wrapper hgroup h3 {
+  font-size: 4rem;
+}
+main section.content-container section.cta .wrapper hgroup p {
+  margin-top: 1rem;
+  font-size: 2rem;
+}
+main section.content-container section.cta .wrapper hgroup .buttons .btn {
+  font-weight: 600;
+  display: inline-block;
+  margin-top: 2rem;
+  margin-right: 1rem;
+  padding: 0.7rem 2rem;
+  background: white;
+  color: rgb(10, 110, 178);
+  border: 1px solid rgb(0, 0, 0);
+  text-decoration: none;
+  border-radius: 2rem;
+  font-size: 1.5rem;
+}
+main section.content-container section.cta .wrapper hgroup .buttons .more {
+  font-size: 1.5rem;
+  text-decoration: none;
+  color: white;
+  font-weight: 900;
+}
+main section.content-container section.cta .wrapper .media {
+  border-radius: 5rem;
+  background-color: #042449;
+  position: absolute;
+  z-index: -1;
+}
+main section.content-container section.cta .wrapper .media img {
+  border-radius: 5rem;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main .features {
+  padding: 0 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column-reverse;
+}
+main .features .media img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main .features .text hgroup h4 {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: rgb(71, 71, 71);
+}
+main .features .text hgroup h3 {
+  font-size: 3rem;
+  margin-top: 1rem;
+}
+main .features .text p {
+  font-size: 1.5rem;
+  margin-top: 2rem;
+}
+main .features .text a {
+  cursor: pointer;
+}
+main .features .text a.btn {
+  display: inline-block;
+  margin-top: 2rem;
+  margin-right: 1rem;
+  padding: 0.7rem 2rem;
+  background: transparent;
+  color: rgb(10, 110, 178);
+  border: 1px solid rgb(13, 105, 166);
+  text-decoration: none;
+  border-radius: 2rem;
+}
+main .features .text a.more {
+  text-decoration: none;
+  color: black;
+  font-weight: 900;
+}
+
+@media (min-width: 1028px) {
+  section.hero {
+    padding-right: 9rem;
+    padding-left: 9rem;
+  }
+  section.hero .media {
+    padding-right: 14rem;
+    padding-left: 14rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+    justify-content: center;
+  }
+  section.hero .media img {
+    width: 40%;
+  }
+  section.hero .media h1 {
+    font-size: 5.5rem;
+    display: inline-block;
+    line-height: normal;
+    text-align: left;
+  }
+  section.hero h2 {
+    padding: 0 25rem;
+  }
+  section.content-container {
+    padding-right: 9rem;
+    padding-left: 9rem;
+  }
+  section.content-container section.feature-cards {
+    display: flex;
+    flex-direction: row;
+  }
+  section.content-container section.feature-cards .feature-card {
+    width: 25%;
+  }
+  section.content-container section.feature-cards .feature-card img {
+    margin-top: 5rem;
+  }
+  section.content-container .features {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+  }
+  section.content-container .features .text {
+    padding: 0 20rem;
+  }
+  section.content-container .features .text h3 {
+    font-size: 4rem;
+  }
+  section.content-container .features .media {
+    width: 100%;
+  }
+  section.content-container .reverse {
+    flex-direction: row-reverse;
+  }
+  section.content-container section.cta .wrapper .media {
+    height: 90%;
+    width: 90%;
+  }
+  section.content-container section.cta .wrapper .media img {
+    height: 100%;
+  }
+}/*# sourceMappingURL=style.css.map */
